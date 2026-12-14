@@ -1,0 +1,19 @@
+# Core Web UI
+streamlit==1.68.0
+
+# PDF Processing
+pypdf==7.4.0
+
+# Local Embeddings & Vector Search
+sentence-transformers==6.3.0
+chromadb==1.5.9
+
+# LLM Integrations (OpenAI primary, Gemini optional)
+openai==3.69.0
+google-genai==3.9.0
+
+# Environment Configuration
+python-dotenv==1.2.4
+
+# Automated Testing
+pytest==9.2.0
